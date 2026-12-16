@@ -1,0 +1,53 @@
+
+> build
+> node scripts/with-app-env.mjs vite build && npm run db:migrate
+
+[nitro:vercel] i Using nodejs22.x runtime.
+[nitro:vercel] i Using web entry format.
+vite v8.3.4 building client environment for production...
+transforming...
+✓ 2054 modules transformed.
+rendering chunks...
+computing gzip size...
+.vercel/output/static/assets/styles-DyO3KbeK.css            38.17 kB │ gzip:   8.01 kB
+.vercel/output/static/assets/rolldown-runtime-hePW80VL.js    0.71 kB │ gzip:   0.42 kB
+.vercel/output/static/assets/reset-password-CkmC5oP0.js      2.66 kB │ gzip:   1.19 kB
+.vercel/output/static/assets/login-BcnIdI_u.js               6.70 kB │ gzip:   2.29 kB
+.vercel/output/static/assets/react-Cvdyeg_0.js               7.87 kB │ gzip:   3.00 kB
+.vercel/output/static/assets/browser-CCrYwriZ.js            23.47 kB │ gzip:   8.86 kB
+.vercel/output/static/assets/client-DM5leUEY.js             32.86 kB │ gzip:  12.41 kB
+.vercel/output/static/assets/routes-BKhflSQ1.js            298.87 kB │ gzip:  92.24 kB
+.vercel/output/static/assets/index-N-Q6LTDj.js             424.41 kB │ gzip: 133.21 kB
+
+✓ built in 1m 15s
+vite v8.3.4 building ssr environment for production...
+transforming...
+✓ 341 modules transformed.
+rendering chunks...
+computing gzip size...
+node_modules/.nitro/vite/services/ssr/assets/styles-DyO3KbeK.css                      38.17 kB │ gzip:  8.01 kB
+node_modules/.nitro/vite/services/ssr/assets/kysely-adapter-Cj_QZw5p.js                0.05 kB │ gzip:  0.07 kB
+node_modules/.nitro/vite/services/ssr/assets/start-5Z2QO8AU.js                         0.14 kB │ gzip:  0.13 kB
+node_modules/.nitro/vite/services/ssr/assets/empty-plugin-adapters-D9UWiqvJ.js         0.22 kB │ gzip:  0.16 kB
+node_modules/.nitro/vite/services/ssr/assets/_tanstack-start-manifest_v-CZNbC7ci.js    1.18 kB │ gzip:  0.47 kB
+node_modules/.nitro/vite/services/ssr/assets/middleware-CByYKQ81.js                    1.91 kB │ gzip:  0.98 kB
+node_modules/.nitro/vite/services/ssr/assets/isolation.server-CGNg1r0B.js              2.01 kB │ gzip:  1.05 kB
+node_modules/.nitro/vite/services/ssr/assets/verify.server-CiUpM5FW.js                 3.50 kB │ gzip:  1.55 kB
+node_modules/.nitro/vite/services/ssr/assets/reset-password-C1ors15C.js                3.84 kB │ gzip:  1.39 kB
+node_modules/.nitro/vite/services/ssr/assets/login-DNlTLX8G.js                         9.95 kB │ gzip:  2.56 kB
+node_modules/.nitro/vite/services/ssr/assets/url-DwGxbmbA.js                          15.82 kB │ gzip:  4.94 kB
+node_modules/.nitro/vite/services/ssr/assets/router-BTD165_E.js                       22.23 kB │ gzip:  7.12 kB
+node_modules/.nitro/vite/services/ssr/assets/signup-format-DLM25yHQ.js                27.86 kB │ gzip:  7.52 kB
+node_modules/.nitro/vite/services/ssr/assets/client-B40BzJxt.js                       37.99 kB │ gzip: 11.65 kB
+node_modules/.nitro/vite/services/ssr/assets/server-CGyYwLWQ.js                       60.65 kB │ gzip: 12.35 kB
+node_modules/.nitro/vite/services/ssr/index.js                                        80.06 kB │ gzip: 20.83 kB
+node_modules/.nitro/vite/services/ssr/assets/routes-Cnwo4etf.js                      118.98 kB │ gzip: 28.94 kB
+node_modules/.nitro/vite/services/ssr/assets/server-DxzraMGn.js                      345.96 kB │ gzip: 81.27 kB
+
+✓ built in 9.47s
+
+[nitro] o Building [Nitro] (preset: vercel, compatibility: 2026-12-12)
+[nitro] √ Generated public .vercel/output/static
+vite v8.3.4 building nitro environment for production...
+transforming...
+✓ 2535 modules transformed.

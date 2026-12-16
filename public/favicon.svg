@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Ashmere">
+  <rect width="32" height="32" rx="7" fill="#234036"/>
+  <path fill="#F3F2EE" d="M16 5.4c.35 0 5.7 6.5 5.7 12.2 0 4.15-2.45 7.15-5.7 7.55-3.25-.4-5.7-3.4-5.7-7.55C10.3 11.9 15.65 5.4 16 5.4z"/>
+  <rect x="15.2" y="23.6" width="1.6" height="3.2" rx="0.7" fill="#F3F2EE"/>
+</svg>

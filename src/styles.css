@@ -1,0 +1,225 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Newsreader", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Figtree", "Avenir Next", "Segoe UI", sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --color-bg: #f1f7fa;
+  --color-surface: #ffffff;
+  --color-elevated: #ffffff;
+  --color-ink: #17334a;
+  --color-muted: #536b7d;
+  --color-subtle: #718696;
+  --color-line: #dce8ee;
+  --color-line-strong: #bfd2de;
+  --color-pine: #087c59;
+  --color-pine-fg: #ffffff;
+  --color-pine-soft: #e3f3ec;
+  --color-brand-blue: #0c4f7c;
+  --color-brand-blue-soft: #e6f1f7;
+  --color-brand-green: #07805b;
+  --color-danger: #8a3a32;
+  --color-danger-soft: #f6e8e6;
+
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-2xl: 32px;
+
+  --shadow-panel: 0 1px 0 rgb(23 51 74 / 0.04), 0 16px 40px rgb(23 51 74 / 0.08);
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--color-bg);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    text-wrap: balance;
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  ::selection {
+    background: var(--color-pine-soft);
+    color: var(--color-ink);
+  }
+}
+
+.press:active {
+  transform: scale(0.98);
+}
+
+.field {
+  height: 2.75rem;
+  width: 100%;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-line-strong);
+  background: var(--color-elevated);
+  padding-inline: 0.75rem;
+  font: inherit;
+  color: var(--color-ink);
+}
+
+.field:focus-visible {
+  outline: 2px solid var(--color-brand-blue);
+  outline-offset: 2px;
+}
+
+.clock-range {
+  accent-color: var(--color-pine);
+  width: 100%;
+  height: 2.75rem;
+}
+
+.week-grid {
+  --hour-head: 2.25rem;
+  --slot: 2.5rem;
+  position: relative;
+  display: grid;
+  grid-template-columns: 4.25rem repeat(5, minmax(8.5rem, 1fr));
+  grid-template-rows: var(--hour-head) repeat(20, var(--slot));
+  min-width: 48rem;
+}
+
+.now-line {
+  position: absolute;
+  left: 4.25rem;
+  right: 0;
+  z-index: 15;
+  height: 1px;
+  background: var(--color-pine);
+  pointer-events: none;
+}
+
+.qr-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  background: color-mix(in oklab, var(--color-ink) 32%, transparent);
+  animation: fade-in 250ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-panel {
+  position: fixed;
+  z-index: 50;
+  left: 50%;
+  top: 50%;
+  width: min(32rem, calc(100% - 2rem));
+  max-height: min(40rem, calc(100% - 2rem));
+  overflow: auto;
+  transform: translate(-50%, -50%);
+  border-radius: var(--radius-2xl);
+  border: 1px solid var(--color-line);
+  background: var(--color-surface);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-panel);
+  animation: modal-in 250ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.modal-panel:focus {
+  outline: none;
+}
+
+.pulse-dot {
+  width: 0.5rem;
+  height: 0.5rem;
+  border-radius: 999px;
+  background: var(--color-pine-fg);
+  box-shadow: 0 0 0 0 color-mix(in oklab, var(--color-pine-fg) 70%, transparent);
+  animation: pulse 1.8s ease-out infinite;
+}
+
+.shake {
+  animation: field-shake 400ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+@keyframes pulse {
+  70% {
+    box-shadow: 0 0 0 6px transparent;
+  }
+}
+
+@keyframes field-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20% {
+    transform: translateX(-4px);
+  }
+  40% {
+    transform: translateX(4px);
+  }
+  60% {
+    transform: translateX(-3px);
+  }
+  80% {
+    transform: translateX(2px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .press:active {
+    transform: none;
+  }
+
+  .modal-overlay,
+  .modal-panel,
+  .pulse-dot,
+  .shake {
+    animation: none;
+  }
+}

@@ -1,0 +1,44 @@
+[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 64.0s of this 74.0s build (87%).
+The slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
+  - plugin @tailwindcss/vite:generate:build transform (75%, 55.7s, 1 call)
+  - plugin vite:css-post renderChunk (2%, 1.8s, 8 calls)
+  - plugin tanstack-start-core:import-protection-transform-cache transform (2%, 1.5s, 2052 calls)
+Additional callback time came from the callbacks below and from callbacks under 1s.
+2 callbacks are listed without a time. Their calls overlapped, so the time inside one call includes work from other calls. To find their cost, profile the build with `node --cpu-prof`:
+  - plugin tanstack-start-core:import-protection resolveId (5830 calls)
+  - plugin tanstack-start-core::server-fn:client transform (16 calls)
+See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.
+
+[33m[PLUGIN_TIMINGS] [0mJavaScript callbacks ran for 8.7s of this 9.4s build (92%).
+The slowest callbacks, timed inside each callback (the wait before a callback starts is excluded, the time it awaits is included):
+  - plugin @tailwindcss/vite:generate:build transform (51%, 4.8s, 1 call)
+Additional callback time came from the callbacks below and from callbacks under 1s.
+3 callbacks are listed without a time. Their calls overlapped, so the time inside one call includes work from other calls. To find their cost, profile the build with `node --cpu-prof`:
+  - plugin tanstack-start-core:import-protection resolveId (1304 calls)
+  - plugin vite:asset load (7 calls)
+  - plugin tanstack-start-core::server-fn:ssr transform (19 calls)
+See https://rolldown.rs/reference/InputOptions.checks#bundlertimings for more details.
+
+`output.codeSplitting.groups[0].name` is a function. Set `output.codeSplitting.groups[0].debugName` so the bundler timing report can identify this group.
+✗ Build failed in 20.50s
+error during build:
+Build failed with 1 error:
+
+[plugin nitro:externals]
+Error: EPERM: operation not permitted, readlink 'C:\Users\AUSTI'
+    at async readlink (node:internal/fs/promises:973:10)
+    at async CachedFileSystem._internalReadlink (C:\Users\AUSTI\Downloads\KENYA UNIVERSITIES MANAGEMENT BOARD\node_modules\nf3\dist\node_modules\@vercel\nft\out\fs.js:1:1318)
+    at async Job.realpath (C:\Users\AUSTI\Downloads\KENYA UNIVERSITIES MANAGEMENT BOARD\node_modules\nf3\dist\node_modules\@vercel\nft\out\node-file-trace.js:1:4416)
+    at async Job.realpath (C:\Users\AUSTI\Downloads\KENYA UNIVERSITIES MANAGEMENT BOARD\node_modules\nf3\dist\node_modules\@vercel\nft\out\node-file-trace.js:1:4644)
+    ... collapsed 5 duplicate lines matching above 1 lines 5 times...
+    at async Job.emitFile (C:\Users\AUSTI\Downloads\KENYA UNIVERSITIES MANAGEMENT BOARD\node_modules\nf3\dist\node_modules\@vercel\nft\out\node-file-trace.js:1:4750)
+    at aggregateBindingErrorsIntoJsError (file:///C:/Users/AUSTI/Downloads/KENYA%20UNIVERSITIES%20MANAGEMENT%20BOARD/node_modules/rolldown/dist/shared/error-Dsqzw0Oa.mjs:49:18)
+    at unwrapBindingResult (file:///C:/Users/AUSTI/Downloads/KENYA%20UNIVERSITIES%20MANAGEMENT%20BOARD/node_modules/rolldown/dist/shared/error-Dsqzw0Oa.mjs:19:128)
+    at #build (file:///C:/Users/AUSTI/Downloads/KENYA%20UNIVERSITIES%20MANAGEMENT%20BOARD/node_modules/rolldown/dist/shared/rolldown-D_vNlorD.mjs:133:34)
+    at async buildEnvironment (file:///C:/Users/AUSTI/Downloads/KENYA%20UNIVERSITIES%20MANAGEMENT%20BOARD/node_modules/vite/dist/node/chunks/node.js:34716:66)
+    at async Object.build (file:///C:/Users/AUSTI/Downloads/KENYA%20UNIVERSITIES%20MANAGEMENT%20BOARD/node_modules/vite/dist/node/chunks/node.js:35137:19)
+    at async buildEnvironments (file:///C:/Users/AUSTI/Downloads/KENYA%20UNIVERSITIES%20MANAGEMENT%20BOARD/node_modules/nitro/dist/vite.mjs:120:17)
+    at async Object.buildApp (file:///C:/Users/AUSTI/Downloads/KENYA%20UNIVERSITIES%20MANAGEMENT%20BOARD/node_modules/vite/dist/node/chunks/node.js:35131:5)
+    at async CAC.<anonymous> (file:///C:/Users/AUSTI/Downloads/KENYA%20UNIVERSITIES%20MANAGEMENT%20BOARD/node_modules/vite/dist/node/cli.js:780:3) {
+  errors: [Getter/Setter]
+}

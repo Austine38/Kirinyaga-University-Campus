@@ -1,0 +1,43 @@
+
+> typecheck
+> tsc --noEmit
+
+src/components/campus/app.tsx(81,11): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(82,11): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(83,11): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(84,11): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(86,19): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(88,13): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(89,28): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(90,18): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(91,28): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/app.tsx(92,18): error TS18046: 'snapshot' is of type 'unknown'.
+src/components/campus/attendance.tsx(12,28): error TS2339: Property 'occurrences' does not exist on type 'unknown'.
+src/components/campus/attendance.tsx(13,22): error TS2339: Property 'rooms' does not exist on type 'unknown'.
+src/components/campus/attendance.tsx(28,28): error TS18046: 'next' is of type 'unknown'.
+src/components/campus/attendance.tsx(29,25): error TS18046: 'next' is of type 'unknown'.
+src/components/campus/attendance.tsx(30,29): error TS18046: 'next' is of type 'unknown'.
+src/components/campus/attendance.tsx(30,65): error TS18046: 'next' is of type 'unknown'.
+src/components/campus/attendance.tsx(99,29): error TS2339: Property 'role' does not exist on type '{}'.
+src/components/campus/attendance.tsx(99,61): error TS2339: Property 'role' does not exist on type '{}'.
+src/components/campus/attendance.tsx(100,33): error TS2339: Property 'role' does not exist on type '{}'.
+src/components/campus/attendance.tsx(136,23): error TS2339: Property 'occurrences' does not exist on type '{}'.
+src/components/campus/attendance.tsx(195,27): error TS2339: Property 'rooms' does not exist on type '{}'.
+src/lib/campus/server.ts(669,12): error TS2345: Argument of type '({ context }: ServerFnCtx<Register, "GET", readonly [FunctionMiddlewareAfterServer<{}, unknown, undefined, { userId: string; }, { bearerToken: string | undefined; }, undefined, undefined>], undefined>) => Promise<...>' is not assignable to parameter of type 'ServerFn<Register, "GET", readonly [FunctionMiddlewareAfterServer<{}, unknown, undefined, { userId: string; }, { bearerToken: string | undefined; }, undefined, undefined>], undefined, Promise<...>, true>'.
+  Type 'Promise<{ role: Role; institution: Record<string, unknown>; rooms: Record<string, unknown>[]; occurrences: Record<string, unknown>[]; student: { id: string; name: string; student_code: string; }; lecturer: { ...; }; }>' is not assignable to type 'Promise<ValidateSerializableMapped<{ role: Role; institution: Record<string, unknown>; rooms: Record<string, unknown>[]; occurrences: Record<string, unknown>[]; student: { id: string; name: string; student_code: string; }; lecturer: { ...; }; }, RegisteredSerializableInput<...>>>'.
+    Type '{ role: Role; institution: Record<string, unknown>; rooms: Record<string, unknown>[]; occurrences: Record<string, unknown>[]; student: { id: string; name: string; student_code: string; }; lecturer: { ...; }; }' is not assignable to type 'ValidateSerializableMapped<{ role: Role; institution: Record<string, unknown>; rooms: Record<string, unknown>[]; occurrences: Record<string, unknown>[]; student: { id: string; name: string; student_code: string; }; lecturer: { ...; }; }, RegisteredSerializableInput<...>>'.
+      Types of property 'institution' are incompatible.
+        Type 'Record<string, unknown>' is not assignable to type 'ValidateSerializableMapped<Record<string, unknown>, RegisteredSerializableInput<Register>>'.
+          'string' index signatures are incompatible.
+            Type 'unknown' is not assignable to type 'SerializationError<"Type may not be serializable">'.
+src/lib/campus/server.ts(821,12): error TS2345: Argument of type '() => Promise<{ rooms: Record<string, unknown>[]; }>' is not assignable to parameter of type 'ServerFn<Register, "GET", readonly [FunctionMiddlewareAfterServer<{}, unknown, undefined, { userId: string; }, { bearerToken: string | undefined; }, undefined, undefined>], undefined, Promise<...>, true>'.
+  Type 'Promise<{ rooms: Record<string, unknown>[]; }>' is not assignable to type 'Promise<ValidateSerializableMapped<{ rooms: Record<string, unknown>[]; }, RegisteredSerializableInput<Register>>>'.
+    Type '{ rooms: Record<string, unknown>[]; }' is not assignable to type 'ValidateSerializableMapped<{ rooms: Record<string, unknown>[]; }, RegisteredSerializableInput<Register>>'.
+      Types of property 'rooms' are incompatible.
+        Type 'Record<string, unknown>[]' is not assignable to type 'ValidateSerializableMapped<Record<string, unknown>, RegisteredSerializableInput<Register>>[]'.
+          Type 'Record<string, unknown>' is not assignable to type 'ValidateSerializableMapped<Record<string, unknown>, RegisteredSerializableInput<Register>>'.
+            'string' index signatures are incompatible.
+              Type 'unknown' is not assignable to type 'SerializationError<"Type may not be serializable">'.
+src/routes/api/auth/$.ts(71,3): error TS2353: Object literal may only specify known properties, and 'server' does not exist in type 'ParamsOptions<"/api/auth/$", ResolveParams<"/api/auth/$">> & FilebaseRouteOptionsInterface<Register, RootRoute<Register, undefined, {}, AnyContext, ... 7 more ..., undefined>, ... 12 more ..., undefined> & UpdatableRouteOptions<...>'.
+src/routes/api/auth/$.ts(73,15): error TS7031: Binding element 'request' implicitly has an 'any' type.
+src/routes/api/auth/$.ts(74,16): error TS7031: Binding element 'request' implicitly has an 'any' type.
