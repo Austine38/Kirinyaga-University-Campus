@@ -1,6 +1,6 @@
-# Ashmere
+# Kirinyaga  University Campus
 
-Ashmere is an institutional campus management and smart-campus simulation. It combines role-protected academic configuration, timetable and room information, separate scheduled and actual occupancy, secure attendance QR workflows, audit records and cryptographic signing.
+Kirinyaga University Campus webis an institutional campus management and smart-campus simulation. It combines role-protected academic configuration, timetable and room information, separate scheduled and actual occupancy, secure attendance QR workflows, audit records and cryptographic signing.
 
 ## Run on Windows
 
