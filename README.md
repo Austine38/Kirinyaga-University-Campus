@@ -5,7 +5,7 @@ Kirinyaga University Campus web is an institutional campus management and smart-
 ## Run on Windows
 
 ```powershell
-cd C:\Users\AUSTI\Downloads\grok-workspace
+open this folder in powershell then run
 npm install
 npm run dev
 ```
